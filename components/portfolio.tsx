@@ -23,7 +23,7 @@ export function Works(){
     const previewVideo=videos.find(video=>project.featuredVideos.includes(video))||videos[0];
     return <Link key={project.id} href={'/projetos/'+project.slug} className="portfolio-fold-card">
      <div className="portfolio-fold-media">{previewVideo?<VideoPreview src={previewVideo} title={'Prévia de '+project.name}/>:<div className="portfolio-fold-empty"><span className="mono">VÍDEO EM CURADORIA</span></div>}<span className="portfolio-fold-index mono">{project.demo?'ESTUDO VISUAL':project.year}</span></div>
-     <div className="portfolio-fold-copy"><div><span className="mono orange">{String(videos.length).padStart(2,'0')} {videos.length===1?'VÍDEO':'VÍDEOS'}</span><h3>{project.name}</h3></div><span className="mono">VER TRABALHO</span></div>
+     <div className="portfolio-fold-copy"><div><span className="mono orange">{String(videos.length).padStart(2,'0')} {videos.length===1?'VÍDEO':'VÍDEOS'}</span><h3>{project.name}</h3></div></div>
     </Link>;
    })}
   </div>:<p className="portfolio-category-empty">Ainda não há trabalhos visíveis.</p>}
